@@ -1,6 +1,3 @@
-
-![NdevX](./banner.png)
-
 # Hi, I'm Navid 👋
 
 ### Python Backend Developer | Django Enthusiast
@@ -10,6 +7,8 @@ I'm a backend developer passionate about building web applications, designing ef
 I enjoy learning new technologies, improving my problem-solving skills, and writing clean, maintainable, and scalable code.
 
 ---
+
+![NdevX](./banner.png)
 
 ### 👨‍💻 About Me
 
