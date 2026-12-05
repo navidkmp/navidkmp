@@ -54,4 +54,4 @@ Git · GitHub · PyCharm · REST APIs
 
 *Always learning. Always building. Always improving.*
 
-![Navid Logo](./develop%20logo.webp)
+![Navid Logo](./develop-logo.webp)
