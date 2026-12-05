@@ -1,42 +1,55 @@
-# Hi, I'm Navid👋 
+# Hi, I'm Navid 👋
 
-Welcome to my GitHub profile! I'm a passionate developer focused on learning and building real-world projects with Python, Django & javascript, react!
+### Python Backend Developer | Django Enthusiast
 
----
+I'm a backend developer passionate about building web applications, designing efficient backend systems, and solving real-world problems through code.
 
-## 💻 About Me
-
-- 🧑‍💻 Backend Developer
-- 🐍 Focused on Python & Django
-- 🌱 Currently learning Web Development and APIs
-- 🚀 Interested in building real-world projects and improving my skills
-- 📍 From: Iran, Tabriz
+I enjoy learning new technologies, improving my problem-solving skills, and writing clean, maintainable, and scalable code.
 
 ---
 
-## 🛠️ Tech Stack
+### 👨‍💻 About Me
 
-### 👨‍💻 Languages
-- Python 🐍
-- JavaScript🔰
+- 🐍 Focused on Python Backend Development
+- ⚙️ Working with Django and backend technologies
+- 🗄️ Interested in database design and optimization
+- 🔐 Interested in API development and application security
+- 📚 Constantly learning and improving my technical skills
+- 🎯 Working toward becoming a skilled Backend Engineer
 
-### 🌐 Backend
-- Django
+---
+
+### 🛠️ Tech Stack
+
+**Languages & Backend**
+
+Python · Django · HTML · CSS · JavaScript
+
+**Databases**
+
+SQLite · PostgreSQL
+
+**Tools & Technologies**
+
+Git · GitHub · PyCharm · REST APIs
+
+---
+
+### 📈 Currently Exploring
+
 - Django REST Framework
-
-### 🎨 Frontend
-- JAVASCRIPT
-- REACT
-
-### 🗄️ Database
-- PostgreSQL
-
-### ⚙️ Tools
-- Git & GitHub
-- VS Code
-- PYcharm
-- PGadmin
+- Advanced Python
+- PostgreSQL & Database Optimization
+- Software Architecture
+- Docker & Deployment
+- Automated Testing
 
 ---
 
-⭐ Thanks for visiting my profile!
+### 🤝 Let's Connect
+
+- GitHub: [@navidkmp](https://github.com/navidkmp)
+
+---
+
+*Always learning. Always building. Always improving.*
