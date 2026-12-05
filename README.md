@@ -1,3 +1,6 @@
+
+![NdevX](./banner.png)
+
 # Hi, I'm Navid 👋
 
 ### Python Backend Developer | Django Enthusiast
