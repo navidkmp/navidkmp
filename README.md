@@ -53,3 +53,7 @@ Git · GitHub · PyCharm · REST APIs
 ---
 
 *Always learning. Always building. Always improving.*
+
+<p align="center">
+  <img src="develop logo.webp" width="850">
+</p>
