@@ -1,3 +1,9 @@
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,50:005BCE,100:00C6FF&section=header&text=NdevX&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&animation=twinkling" width="100%" />
+</p>
+
+
 # Hi, I'm Navid 👋
 
 ### Python Backend Developer | Django Enthusiast
