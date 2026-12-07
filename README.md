@@ -32,7 +32,7 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:00C6FF,100:005BCE" width="80%" />
 </p>
 
-<h2 align="center">⚡ ABOUT ME</h
+<h2 align="center">⚡ ABOUT ME</h2>
 
                                
 <p align="center">
