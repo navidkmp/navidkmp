@@ -46,20 +46,20 @@
 ---
 
 
+
 ---
 
-<h2 align="center">📊 GITHUB ANALYTICS</h2>
+<h2 align="center">◈ NdevX TERMINAL</h2>
 
 <p align="center">
   <img
-    width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-  />
-  <img
-    width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1000&color=00C6FF&center=true&vCenter=true&width=650&height=120&lines=%3E+Initializing+NdevX...;%3E+Loading+Python+Environment...;%3E+Django+Backend+System+Ready;%3E+Building+Something+New...;%3E+System+Online+%E2%9C%93"
+    width="100%"
+    alt="NdevX Terminal Animation"
   />
 </p>
+
+---
 
 <p align="center">
   <img
