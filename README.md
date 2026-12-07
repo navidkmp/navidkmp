@@ -47,8 +47,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-BACKEND%20DEVELOPMENT-005BCE?style=for-the-badge&logo=code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/STATUS-LEARNING-00A6FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/●_NdevX-ONLINE-005BCE?style=for-the-badge&labelColor=020617"/>
+  <img src="https://img.shields.io/badge/CURRENTLY-LEARNING_PYTHON_%26_DJANGO-00C6FF?style=for-the-badge&labelColor=020617"/>
 </p>
 
 <p align="center">
@@ -61,10 +61,7 @@
   <img src="https://skillicons.dev/icons?i=python,django,html,css,js,git,github,vscode&theme=dark" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/●_NdevX-ONLINE-005BCE?style=for-the-badge&labelColor=020617"/>
-  <img src="https://img.shields.io/badge/CURRENTLY-LEARNING_PYTHON_%26_DJANGO-00C6FF?style=for-the-badge&labelColor=020617"/>
-</p>
+
 
 <p align="center">
   <img
