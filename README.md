@@ -72,7 +72,11 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:00C6FF,100:005BCE" width="80%" />
+  <img
+    src="./assets/ndevx-banner.png"
+    alt="NdevX Futuristic Developer Workspace"
+    width="100%"
+  />
 </p>
 
 <h2 align="center">◈ NdevX TERMINAL</h2>
