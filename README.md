@@ -38,7 +38,7 @@
 
 <br><br>
 
-<h2 align="center">ABOUT ME</h2>
+<h2 align="center">◈ ABOUT ME</h2>
 
 <br>
 
@@ -71,7 +71,7 @@
 
 <br><br>
 
-<h2 align="center">TECH STACK</h2>
+<h2 align="center">◈ TECH STACK</h2>
 
 <br>
 
