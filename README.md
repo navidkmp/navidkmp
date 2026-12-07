@@ -85,6 +85,16 @@
   />
 </p>
 
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"
+    alt="GitHub Contribution Snake Animation"
+    width="100%"
+  />
+</p>
+
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:00C6FF,100:005BCE" width="80%" />
 </p>
