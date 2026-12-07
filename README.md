@@ -15,19 +15,19 @@
 
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/navidkmp">
     <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00C6FF"/>
   </a>
-  <a href="https://YOUR_WEBSITE.com">
+  <a href="https://ndevx.onrender.com">
     <img src="https://img.shields.io/badge/NdevX-020617?style=for-the-badge&logo=vercel&logoColor=00C6FF"/>
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:www.ndevx@gmail.com">
     <img src="https://img.shields.io/badge/Email-020617?style=for-the-badge&logo=gmail&logoColor=00C6FF"/>
   </a>
-  <a href="https://t.me/YOUR_TELEGRAM">
+  <a href="https://t.me/ndevx">
     <img src="https://img.shields.io/badge/Telegram-005BCE?style=for-the-badge&logo=telegram&logoColor=white"/>
   </a>
-  <a href="https://wa.me/YOUR_PHONE_NUMBER">
+  <a href="https://wa.me/+989224385099">
     <img src="https://img.shields.io/badge/WhatsApp-075E54?style=for-the-badge&logo=whatsapp&logoColor=white"/>
   </a>
 </p>
