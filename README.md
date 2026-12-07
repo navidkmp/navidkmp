@@ -87,11 +87,6 @@
 </p>
 
 
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:00C6FF,100:005BCE" width="80%" />
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00C6FF,50:005BCE,100:020617&section=footer&animation=twinkling" width="100%" />
 </p>
