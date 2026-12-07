@@ -3,12 +3,17 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,50:005BCE,100:00C6FF&section=header&text=NdevX&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&animation=twinkling" width="100%" />
 </p>
 
+<br>
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&duration=4000&pause=1000&color=1F6EF7&center=true&vCenter=true&width=600&lines=Python+Developer;Django+Developer;Backend+Engineer" alt="Typing SVG" />
 </p>
 
+<br><br>
 
 <h2 align="center">◈ CONNECT WITH ME</h2>
+
+<br>
 
 <p align="center">
   <a href="https://github.com/YOUR_USERNAME">
@@ -28,17 +33,24 @@
   </a>
 </p>
 
+<br><br>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:00C6FF,100:005BCE" width="80%" />
 </p>
 
+<br><br>
+
 <h2 align="center">⚡ ABOUT ME</h2>
 
-                               
+<br>
+
 <p align="center">
   I'm Navid, a developer passionate about technology
   and building useful digital experiences.
 </p>
+
+<br>
 
 <p align="center">
   💻 Currently learning Python & Django<br>
@@ -47,32 +59,40 @@
   🧠 Always learning and improving
 </p>
 
+<br>
+
 <p align="center">
   <img src="https://img.shields.io/badge/●_NdevX-ONLINE-005BCE?style=for-the-badge&labelColor=020617"/>
   <img src="https://img.shields.io/badge/CURRENTLY-LEARNING_PYTHON_%26_DJANGO-00C6FF?style=for-the-badge&labelColor=020617"/>
 </p>
 
+<br><br>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:00C6FF,100:005BCE" width="80%" />
 </p>
 
+<br><br>
+
 <h2 align="center">⚡ TECH STACK</h2>
+
+<br>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,django,html,css,js,git,github,vscode&theme=dark" />
 </p>
 
-
+<br><br>
 
 <p align="center">
-  <img
-    src="./assets/ndevx-banner.png"
-    alt="NdevX Futuristic Developer Workspace"
-    width="100%"
-  />
+  <img src="./assets/ndevx-banner.png" alt="NdevX Futuristic Developer Workspace" width="100%" />
 </p>
 
+<br><br>
+
 <h2 align="center">◈ NdevX TERMINAL</h2>
+
+<br>
 
 <p align="center">
   <img
@@ -82,7 +102,7 @@
   />
 </p>
 
-
+<br><br>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00C6FF,50:005BCE,100:020617&section=footer&animation=twinkling" width="100%" />
