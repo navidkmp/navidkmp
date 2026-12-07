@@ -22,13 +22,14 @@
   <a href="https://wa.me/YOUR_PHONE_NUMBER">
     <img src="https://img.shields.io/badge/WhatsApp-075E54?style=for-the-badge&logo=whatsapp&logoColor=white"/>
   </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-020617?style=for-the-badge&logo=gmail&logoColor=00C6FF"/>
+  </a>
   <a href="https://YOUR_WEBSITE.com">
     <img src="https://img.shields.io/badge/NdevX-020617?style=for-the-badge&logo=vercel&logoColor=00C6FF"/>
   </a>
 </p>
 ---
----
-
 
 <h2 align="center">⚡ ABOUT ME</h2>
 
