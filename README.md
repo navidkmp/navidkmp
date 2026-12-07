@@ -3,14 +3,9 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,50:005BCE,100:00C6FF&section=header&text=NdevX&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&animation=twinkling" width="100%" />
 </p>
 
-
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&duration=4000&pause=1000&color=1F6EF7&center=true&vCenter=true&width=600&lines=Python+Developer;Django+Developer;Backend+Engineer" alt="Typing SVG" />
 </p>
-
-
-
 
 ---
 
@@ -35,3 +30,17 @@
 
 ---
 
+<h2 align="center">⚡ TECH STACK</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,html,css,js,git,github,vscode&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PYTHON-005BCE?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DJANGO-092E20?style=flat-square&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+</p>
+
+---
