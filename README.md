@@ -8,7 +8,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&duration=4000&pause=1000&color=1F6EF7&center=true&vCenter=true&width=600&lines=Python+Developer;Django+Developer;Backend+Engineer" alt="Typing SVG" />
 </p>
 
----
+
 
 <h2 align="center">◈ CONNECT WITH ME</h2>
 
@@ -53,9 +53,7 @@
   <img src="https://img.shields.io/badge/STATUS-LEARNING-00A6FF?style=for-the-badge"/>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:00C6FF,100:005BCE" width="80%" />
-</p>
+
 
 <h2 align="center">⚡ TECH STACK</h2>
 
