@@ -11,61 +11,27 @@
 
 
 
-# Hi, I'm Navid 👋
-
-### Python Backend Developer | Django Enthusiast
-
-I'm a backend developer passionate about building web applications, designing efficient backend systems, and solving real-world problems through code.
-
-I enjoy learning new technologies, improving my problem-solving skills, and writing clean, maintainable, and scalable code.
 
 ---
 
-![NdevX](./banner.png)
+<h2 align="center">⚡ ABOUT ME</h2>
 
-### 👨‍💻 About Me
+<p align="center">
+  I'm Navid, a developer passionate about technology
+  and building useful digital experiences.
+</p>
 
-- 🐍 Focused on Python Backend Development
-- ⚙️ Working with Django and backend technologies
-- 🗄️ Interested in database design and optimization
-- 🔐 Interested in API development and application security
-- 📚 Constantly learning and improving my technical skills
-- 🎯 Working toward becoming a skilled Backend Engineer
+<p align="center">
+  💻 Currently learning Python & Django<br>
+  🌐 Exploring Backend Development<br>
+  🚀 Building real-world projects<br>
+  🧠 Always learning and improving
+</p>
 
----
-
-### 🛠️ Tech Stack
-
-**Languages & Backend**
-
-Python · Django · HTML · CSS · JavaScript
-
-**Databases**
-
-SQLite · PostgreSQL
-
-**Tools & Technologies**
-
-Git · GitHub · PyCharm · REST APIs
+<p align="center">
+  <img src="https://img.shields.io/badge/FOCUS-BACKEND%20DEVELOPMENT-005BCE?style=for-the-badge&logo=code&logoColor=white"/>
+  <img src="https://img.shields.io/badge/STATUS-LEARNING-00A6FF?style=for-the-badge"/>
+</p>
 
 ---
-
-### 📈 Currently Exploring
-
-- Django REST Framework
-- Advanced Python
-- PostgreSQL & Database Optimization
-- Software Architecture
-- Docker & Deployment
-- Automated Testing
-
----
-
-### 🤝 Let's Connect
-
-- GitHub: [@navidkmp](https://github.com/navidkmp)
-
----
-
-*Always learning. Always building. Always improving.*
 
