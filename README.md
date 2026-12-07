@@ -88,7 +88,7 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"
+    src="https://raw.githubusercontent.com/navidkmp/navidkmp/output/github-contribution-grid-snake.svg"
     alt="GitHub Contribution Snake Animation"
     width="100%"
   />
