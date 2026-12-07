@@ -81,9 +81,7 @@
   />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1500&color=00C6FF&center=true&vCenter=true&width=650&lines=Code+is+my+language.;Turning+ideas+into+reality.;Welcome+to+NdevX." alt="NdevX Signature"/>
-</p>
+
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00C6FF,50:005BCE,100:020617&section=footer&animation=twinkling" width="100%" />
