@@ -62,10 +62,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PYTHON-005BCE?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DJANGO-092E20?style=flat-square&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/●_NdevX-ONLINE-005BCE?style=for-the-badge&labelColor=020617"/>
+  <img src="https://img.shields.io/badge/CURRENTLY-LEARNING_PYTHON_%26_DJANGO-00C6FF?style=for-the-badge&labelColor=020617"/>
 </p>
 
 <p align="center">
@@ -86,10 +84,7 @@
   />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/●_NdevX-ONLINE-005BCE?style=for-the-badge&labelColor=020617"/>
-  <img src="https://img.shields.io/badge/CURRENTLY-LEARNING_PYTHON_%26_DJANGO-00C6FF?style=for-the-badge&labelColor=020617"/>
-</p>
+
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00C6FF,50:005BCE,100:020617&section=footer&animation=twinkling" width="100%" />
