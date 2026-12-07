@@ -58,7 +58,7 @@
   <a href="https://github.com/YOUR_USERNAME/PROJECT_ONE">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=PROJECT_ONE&theme=tokyonight&hide_border=true" />
   </a>
-  <a href="https://github.com/YOUR_USERNAME/PROJECT_TWO">
+  <a href="https://github.com/navidkmp/web-link-collector">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=navidkmp&web-link-collector&theme=tokyonight&hide_border=true" />
   </a>
 </p>
